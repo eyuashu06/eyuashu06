@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Eyuel Ashenafi
+# 👋 Hey There, I'm Eyuel Ashenafi
 
 <div align="center">
 
