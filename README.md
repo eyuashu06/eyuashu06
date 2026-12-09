@@ -6,17 +6,6 @@ Software Engineering student at Adama Science and Technology University (ASTU) a
 
 [Email](mailto:eashenafi82@gmail.com) · [LinkedIn](https://linkedin.com/in/eyuel-ashenafi-16a474382) · [Telegram](https://t.me/Eyuuell) · [Instagram](https://instagram.com/eyuel_ashenafi_ea)
 
-## Skills
-
-| | |
-| --- | --- |
-| **Languages** | JavaScript, TypeScript, Python, Java, PHP |
-| **Frontend** | React, Vue.js, HTML5, CSS3, Tailwind CSS, Vite |
-| **Backend** | Node.js, Express.js, Laravel |
-| **Databases and Cloud** | MySQL, PostgreSQL, MongoDB Atlas, Supabase, Firebase, Prisma ORM |
-| **Auth and Security** | JWT, Laravel Sanctum, Role-Based Access Control |
-| **Tools** | Git, GitHub, Postman, Vercel, REST APIs, MVC |
-
 ## Project Experience
 
 **Full-Stack Developer | Property & Rent Management System: METEBABER Building** (2026 – Present)
