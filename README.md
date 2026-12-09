@@ -1,194 +1,56 @@
-# 👋 Hey There, I'm Eyuel Ashenafi
+# Eyuel Ashenafi
 
-<div align="center">
+**Full-Stack Developer · Software Engineer**
 
-### 🚀 Full-Stack Developer | Software Engineering Student | Lifelong Learner
+Software Engineering student at Adama Science and Technology University (ASTU) and Software Engineering Intern at Omishtu Software Company. I build and deploy complete web applications, from React and Vue.js frontends to Node.js and Laravel backends.
 
-<p>
-I am a <b>Full-Stack Developer and Software Engineering student at Adama Science and Technology University (ASTU)</b> and a <b>Software Engineering Intern at Omishtu Software Company</b>. I design, build, and deploy complete web applications, from React and Vue.js frontends to Node.js and Laravel backends, and I enjoy turning real-world problems into working software.
-</p>
+[Email](mailto:eashenafi82@gmail.com) · [LinkedIn](https://linkedin.com/in/eyuel-ashenafi-16a474382) · [Telegram](https://t.me/Eyuuell) · [Instagram](https://instagram.com/eyuel_ashenafi_ea)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=Full-Stack+Developer;Software+Engineering+Student+%40+ASTU;React+%7C+Vue.js+%7C+TypeScript;Node.js+%7C+Express+%7C+Laravel;Building+and+Deploying+Real+Apps" />
+## Skills
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=eyuashu06&label=Profile%20Views&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/github/followers/eyuashu06?label=Followers&style=flat&logo=github" />
-<img src="https://img.shields.io/github/stars/eyuashu06?affiliations=OWNER&style=flat&logo=github" />
-</p>
+| | |
+| --- | --- |
+| **Languages** | JavaScript, TypeScript, Python, Java, PHP |
+| **Frontend** | React, Vue.js, HTML5, CSS3, Tailwind CSS, Vite |
+| **Backend** | Node.js, Express.js, Laravel |
+| **Databases and Cloud** | MySQL, PostgreSQL, MongoDB Atlas, Supabase, Firebase, Prisma ORM |
+| **Auth and Security** | JWT, Laravel Sanctum, Role-Based Access Control |
+| **Tools** | Git, GitHub, Postman, Vercel, REST APIs, MVC |
 
-</div>
+## Project Experience
 
----
+**Full-Stack Developer | Property & Rent Management System: METEBABER Building** (2026 – Present)
+- Developing the frontend and backend of a system for managing the building's property and rent
 
-## 🌟 About Me
+**Full-Stack Developer | Abebech Gobena Hospital Project** (2026 – Present)
+- Working across both frontend and backend on a software project for Abebech Gobena Hospital
 
-* 🎓 Software Engineering student at **Adama Science and Technology University (ASTU)**
-* 💼 Software Engineering Intern at **Omishtu Software Company** (Laravel, Vue.js, React.js)
-* 💻 Full-stack: frontend, backend, databases, authentication, and deployment
-* 🌍 Shipping live apps on **Vercel** with **Supabase**, **Firebase**, and **MongoDB Atlas**
-* 🤖 Integrating AI features with the **Google Gemini API**
-* 🤝 Open to collaboration and open-source contributions
-* ⚡ Fun Fact: I enjoy turning challenging problems into elegant solutions.
+**Full-Stack Developer | Payment Verification App** (2026 – Present)
+- Developing the user interface and server-side logic of an application for verifying payments
 
----
+**Full-Stack Developer | Coffee House Project** (2026 – Present)
+- Developing both frontend and backend for a coffee house software solution
 
-## 🌐 Connect With Me
+**Full-Stack Developer | [ASTU Complaint & Issue Tracking System](https://github.com/eyuashu06/ASTU_Complaint_and_Issue_Tracking_Managment_System)** (2026 – Present)
+- Built a complaint management platform for ASTU using React, Node.js, Express, and MongoDB Atlas
+- Designed secure JWT authentication with role-based authorization, file uploads (Multer), and email notifications (Nodemailer, Mailtrap)
+- Developed analytics and RESTful APIs following MVC architecture
 
-<div align="center">
+**Full-Stack Developer | Student Marketplace: Team Project** (2026 – Present)
+- Built backend APIs for a marketplace exclusive to verified university students using Node.js, Express, and Prisma ORM
+- Migrated the database from SQLite to MongoDB Atlas, restructuring the schema for scale
+- Implemented secure JWT-based authentication and authorization
 
-<a href="mailto:eashenafi82@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+**Full-Stack Developer | [RecallAI (FlashGEN AI): AI Flashcards](https://github.com/eyuashu06/FlashGEN_AI)** ([Live demo](https://flash-gen-ai-six.vercel.app))
+- Built an AI-powered spaced-repetition flashcard app that generates study cards with the Google Gemini API, using React, TypeScript, Express, and Firebase; deployed on Vercel
 
-<a href="https://linkedin.com/in/eyuel-ashenafi-16a474382" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+**Full-Stack Developer | [WeddingPass: Digital Invitations & QR Ticketing](https://github.com/eyuashu06/Wedding-Invitation-Digital-Ticket-Management)** ([Live demo](https://wedding-invitation-digital-ticket-m-pi.vercel.app/))
+- Built digital invitations with real-time RSVP tracking, attendance analytics, and QR-code venue check-in using React, TypeScript, and Supabase (PostgreSQL, Auth, RLS)
 
-<a href="https://t.me/Eyuuell" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
+**Full-Stack Developer | HarmonyHub: Music Analysis Web App** (2026 – Present)
+- Designing a web app that analyzes uploaded songs to detect musical key, chords, harmony, and scale using React and Node.js
+- Building the analysis dashboard and working on automatic chord/key detection and metadata extraction
 
-<a href="https://instagram.com/eyuel_ashenafi_ea" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+## Open To
 
-</div>
-
----
-
-## 💻 Tech Stack
-
-### 🚀 Languages
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=js,ts,python,java,php" />
-</p>
-
-### 🎨 Frontend
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=html,css,react,vue,tailwind,vite" />
-</p>
-
-### ⚙️ Backend
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" />
-    <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apache-tomcat&logoColor=black" />
-</p>
-
-### 🗄️ Databases, ORM & Cloud
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase,prisma" />
-</p>
-
-### 🛠️ Tools & Platforms
-
-<p align="left">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🧠 RecallAI (FlashGEN AI): AI Flashcards
-AI-powered spaced-repetition flashcard app that generates study cards with the Gemini API.
-
-**Tech Stack:** React • TypeScript • Vite • Tailwind CSS • Express.js • Firebase • Google Gemini API
-🔗 [Live demo](https://flash-gen-ai-six.vercel.app) • [Source](https://github.com/eyuashu06/FlashGEN_AI)
-
----
-
-### 💍 WeddingPass: Digital Invitations & QR Ticketing
-Digital wedding invitations, real-time RSVP tracking, attendance analytics, and secure QR-code venue check-in.
-
-**Tech Stack:** React 18 • TypeScript • Vite • Tailwind CSS • Supabase (PostgreSQL, Auth, RLS) • Recharts
-🔗 [Live demo](https://wedding-invitation-digital-ticket-m-pi.vercel.app/) • [Source](https://github.com/eyuashu06/Wedding-Invitation-Digital-Ticket-Management)
-
----
-
-### 🏛 ASTU Complaint & Issue Tracking System
-Complaint management platform where students submit complaints and departments and admins track, reply to, and resolve them, with email notifications and a Gemini-assisted chatbot.
-
-**Tech Stack:** Node.js • Express.js • MongoDB • JWT (role-based access) • Multer • Nodemailer
-🔗 [Source](https://github.com/eyuashu06/ASTU_Complaint_and_Issue_Tracking_Managment_System)
-
----
-
-### 🍔 Campus Food Ordering & Delivery (Team Project)
-Mobile platform for university students to browse campus vendors, order for delivery or dine-in, track orders, and rate vendors and delivery agents.
-
-**Tech Stack:** Expo / React Native • Node.js • Express.js • Prisma
-🔗 [Source](https://github.com/ByteBiteDev/campus-food-ordering-platform)
-
----
-
-### 🛒 Student Marketplace (Team Project)
-Marketplace backend exclusive to verified university students, with secure JWT authentication.
-
-**Tech Stack:** Node.js • Express.js • Prisma • MongoDB Atlas
-
----
-
-### 🔐 Role-Based User Management System (RBAC)
-Role, permission, and user administration system with REST APIs.
-
-**Tech Stack:** Laravel • Vue.js • MySQL • Laravel Sanctum • Spatie Permission
-
----
-
-### 🎵 HarmonyHub: Music Analysis Web App *(in progress)*
-Analyzes uploaded songs to detect musical key, chords, harmony, and scale.
-
-**Tech Stack:** React • Node.js
-
----
-
-### 🎓 Student Registration System
-Student records management platform with a full frontend and backend.
-
-**Tech Stack:** JavaScript • Node.js • MySQL
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="./github-metrics.svg" alt="GitHub activity and contribution graph for eyuashu06" />
-
-</div>
-
----
-
-## 🎯 Current Goals
-
-* ✅ Build and deploy production-ready full-stack applications
-* ✅ Grow as a Software Engineering Intern at Omishtu Software Company
-* 🔄 Learn Cloud Computing & DevOps
-* 🔄 Contribute to open-source projects
-* 🎯 Secure impactful Software Engineering opportunities
-
----
-
-## 💡 Developer Philosophy
-
-<div align="center">
-
-> **"Code. Learn. Build. Repeat."**
-
-*"Every line of code is an opportunity to create something meaningful and improve the lives of others."*
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile! ⭐
-
-If you like my work, consider giving a ⭐ to the repositories you find useful.
-
-</div>
+Freelance and business projects, internships, and open-source collaboration. Contact me by email or Telegram.
